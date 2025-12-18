@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mundo Invertido</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="noise-overlay"></div>
+
+  <header class="top-bar">
+    <div class="logo">
+      <span class="logo-symbol">⧖</span>
+      <span class="logo-text">Mundo Invertido</span>
+    </div>
+    <nav class="nav">
+      <a href="#inicio">Início</a>
+      <a href="#historia">História</a>
+      <a href="#criaturas">Criaturas</a>
+      <a href="#portal">Portal</a>
+    </nav>
+    <button id="btn-toggle" class="btn-primary">Entrar no Mundo Invertido</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="section hero">
+      <div class="hero-content">
+        <h1 class="glitch" data-text="Mundo Invertido">Mundo Invertido</h1>
+        <p>
+          Um reflexo sombrio da nossa realidade, onde o ar é denso, o silêncio é pesado
+          e cada sombra pode esconder algo desconhecido.
+        </p>
+        <div class="hero-actions">
+          <button id="btn-portal-hero" class="btn-secondary">Ativar Portal</button>
+          <span class="hero-hint">Role a página para explorar...</span>
+        </div>
+      </div>
+      <div class="hero-orb"></div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section id="historia" class="section section-dark">
+      <div class="section-header">
+        <h2>Origem do Mundo Invertido</h2>
+        <p>
+          Dizem que o Mundo Invertido nasceu de uma ruptura entre dimensões. Um erro, um experimento,
+          ou talvez algo que nunca deveria ter sido tocado.
+        </p>
+      </div>
+
+      <div class="grid history-grid">
+        <article class="card">
+          <h3>Atmosfera</h3>
+          <p>
+            A luz é filtrada por uma névoa constante. As cores parecem drenadas, como se a própria
+            realidade estivesse adoecida. Sons são distorcidos e ecoam por mais tempo do que deveriam.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Tempo</h3>
+          <p>
+            O tempo não flui de forma normal. Relógios enlouquecem, dias parecem minutos e minutos
+            parecem eternidade. A sensação é de estar sempre preso entre o antes e o depois.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Conexão</h3>
+          <p>
+            Em certos lugares do nosso mundo, portais podem se abrir. São rachaduras sutis:
+            luzes piscando, interferência em aparelhos, sensações estranhas… como se alguém
+            estivesse observando do outro lado.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CRIATURAS -->
+    <section id="criaturas" class="section section-creatures">
+      <div class="section-header">
+        <h2>Criaturas do Outro Lado</h2>
+        <p>
+          Nem tudo que habita o Mundo Invertido pode ser visto claramente. Algumas coisas você sente,
+          outras você apenas tenta não perceber.
+        </p>
+      </div>
+
+      <div class="grid creature-grid">
+        <article class="card creature-card">
+          <div class="creature-glow"></div>
+          <h3>Sombras Andantes</h3>
+          <p>
+            Formas indefinidas que se movem entre a neblina. Você nunca as vê totalmente,
+            apenas reflexos e silhuetas passando pelo canto do olho.
+          </p>
+          <span class="tag">Presenças</span>
+        </article>
+
+        <article class="card creature-card">
+          <div class="creature-glow glow-red"></div>
+          <h3>Eco de Vozes</h3>
+          <p>
+            Nem sempre são palavras claras, mas sussurros que imitam pessoas que você conhece.
+            Chamam pelo seu nome, repetem memórias, distorcem lembranças.
+          </p>
+          <span class="tag">Psíquico</span>
+        </article>
+
+        <article class="card creature-card">
+          <div class="creature-glow glow-blue"></div>
+          <h3>Caçador do Véu</h3>
+          <p>
+            Uma entidade que segue rastros de medo. Não se guia pela visão, mas pela intensidade
+            das emoções. Quanto mais medo, mais perto ele está.
+          </p>
+          <span class="tag">Predador</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- PORTAL -->
+    <section id="portal" class="section section-portal">
+      <div class="portal-wrapper">
+        <div class="portal-ring">
+          <div class="portal-core"></div>
+        </div>
+        <div class="portal-info">
+          <h2>Portal Entre Mundos</h2>
+          <p>
+            Clique no botão abaixo para alternar entre o nosso mundo e o Mundo Invertido.
+            Observe como a atmosfera, as cores e a sensação geral se transformam.
+          </p>
+          <button id="btn-portal" class="btn-primary">Abrir Portal</button>
+          <p class="portal-status">
+            Estado atual: <span id="portal-state">Mundo Normal</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>
+      Mundo Invertido • Site de estudo em HTML, CSS e JavaScript • Criado por Fernando com auxílio do Argon.
+    </small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
